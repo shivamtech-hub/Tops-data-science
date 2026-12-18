@@ -201,14 +201,14 @@ student = {"name":"Abhishek","age":21,"marks":85}
 print(len(student))
 
 
-# set():- A set is an unordered collection of unique elements. It is mutable,meaning you can add or remove elements from a set after its creation. 
+# set{}:- A set is an unordered collection of unique elements. It is mutable,meaning you can add or remove elements from a set after its creation. 
 ## 
 # tuple():- A tuple is an ordered collection of elements. It is immutable, meaning you cannot modify its elements after creation.
 ## 
 
 
 
-# List():- A list is an ordered collection of elements. It is mutable, meaning you can modify its elements after creation.
+# List[]:- A list is an ordered collection of elements. It is mutable, meaning you can modify its elements after creation.
 #  and duplicate values are allowed in a list. lists are defined using square brackets [] and can contain elements of different data types
     
 
